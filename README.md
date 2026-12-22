@@ -1,4 +1,6 @@
-# sabari-portfolio # Hi, I'm Sabari Saravanan 👋
+# sabari-portfolio 
+
+Hi, I'm Sabari Saravanan 👋
 
 **Aspiring Full Stack Developer** | B.E. Computer Science and Engineering (3rd year), Muthayammal Engineering College
 
